@@ -13,6 +13,7 @@ subprojects {
 
     jar {
         from "LICENSE"
+        inputs.property "archivesName", project.base.archivesName
     }
 
     java {
@@ -21,7 +22,6 @@ subprojects {
         if (JavaVersion.current() < javaVersion) {
             toolchain.languageVersion = JavaLanguageVersion.of(targetJavaVersion)
         }
-        archivesBaseName = project.archives_base_name
 
         withSourcesJar()
     }

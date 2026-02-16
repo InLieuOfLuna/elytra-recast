@@ -1,5 +1,5 @@
 plugins {
-    id 'fabric-loom' version '1.9.2'
+    id 'fabric-loom' version '1.15-SNAPSHOT'
 }
 
 group 'me.lunaluna.elytra-recast'
@@ -22,7 +22,6 @@ dependencies {
     modApi("me.shedaniel.cloth:cloth-config-fabric:$cloth_config_version") {
         exclude(group: "net.fabricmc.fabric-api")
     }
-
     // Gson
     implementation "com.google.code.gson:gson:$gson_version"
 }
